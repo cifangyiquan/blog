@@ -1,6 +1,6 @@
 ---
 title: ChatGLM-6B 实践分享
-date: 2026-03-05 03:19:02
+date: 2026-03-05 13:36:39
 tags:
 - machine_learning
 categories:

@@ -2,7 +2,7 @@
 title: 机器学习中的函数总结
 author: 此方一泉
 cover: http://ww1.sinaimg.cn/large/72fd1f85ly1gnqls8gqtij20fz0bnjrt.jpg
-date: 2026-03-05 03:19:02
+date: 2026-03-05 13:36:39
 ---
 
 > 注意：图片在微信编辑器中需要手动上传或使用永久链接

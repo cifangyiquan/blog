@@ -2,7 +2,7 @@
 title: crontab执行失败的一些解决办法
 author: 此方一泉
 cover: https://photo-bank-1252755077.cos.ap-beijing.myqcloud.com/img%2Fc1fd611394b9437b9142e4ccd10c58e9.png
-date: 2026-03-05 03:19:02
+date: 2026-03-05 13:36:39
 ---
 
 > 注意：图片在微信编辑器中需要手动上传或使用永久链接

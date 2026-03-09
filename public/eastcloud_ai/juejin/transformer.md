@@ -1,6 +1,6 @@
 ---
 title: Transformer原理——Open AI 和 DeepMind使用的神经网络
-date: 2026-03-05 03:19:02
+date: 2026-03-05 13:36:39
 tags:
 - machine_learning
 categories:

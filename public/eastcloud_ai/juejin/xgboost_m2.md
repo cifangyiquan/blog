@@ -1,6 +1,6 @@
 ---
 title: xgboost4j 在apple m2芯片上临时使用方法
-date: 2026-03-05 03:19:02
+date: 2026-03-05 13:36:39
 tags:
 - machine_learning
 categories:

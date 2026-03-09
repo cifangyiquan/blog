@@ -2,7 +2,7 @@
 title: Transformer原理——Open AI 和 DeepMind使用的神经网络
 author: 此方一泉
 cover: https://miro.medium.com/v2/resize:fit:828/1*mn3V4GHG9OABem9i26NVfg.gif
-date: 2026-03-05 03:19:02
+date: 2026-03-05 13:36:39
 ---
 
 > 注意：图片在微信编辑器中需要手动上传或使用永久链接
